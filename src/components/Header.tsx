@@ -5,8 +5,7 @@ export default function Header() {
       <h1 className="text-2xl font-bold text-white">ExploreCambodia</h1>
       <nav className="space-x-6 text-white font-medium">
         <a href="#" className="hover:underline">Home</a>
-        <a href="#" className="hover:underline">Packages</a>
-        <a href="#" className="hover:underline">Events</a>
+        <a href="#" className="hover:underline">Places</a>
         <a href="#" className="hover:underline">About Us</a>
         <a href="#" className="hover:underline">Articles</a>
       </nav>
